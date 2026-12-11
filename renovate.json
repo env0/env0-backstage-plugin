@@ -70,6 +70,21 @@
       "matchManagers": ["npm"],
       "matchPackageNames": ["linkify-it"],
       "allowedVersions": "<6"
+    },
+    {
+      "matchManagers": ["npm"],
+      "matchPackageNames": [
+        "react",
+        "react-dom",
+        "@types/react",
+        "@types/react-dom"
+      ],
+      "allowedVersions": "<19"
+    },
+    {
+      "matchManagers": ["npm"],
+      "matchPackageNames": ["react-router", "react-router-dom"],
+      "allowedVersions": "<7"
     }
   ]
 }
