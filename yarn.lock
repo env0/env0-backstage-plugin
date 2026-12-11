@@ -4483,11 +4483,11 @@ __metadata:
     ansi-to-react: "npm:6.2.6"
     git-url-parse: "npm:16.1.0"
     lodash: "npm:4.18.1"
-    react: "npm:^16.13.1 || ^17.0.0 || ^18.0.0"
+    react: "npm:^18.0.0"
     react-use: "npm:17.6.1"
     zod: "npm:^4.6.6"
   peerDependencies:
-    react: ^16.13.1 || ^17.0.0 || ^18.0.0
+    react: ^18.0.0
   languageName: unknown
   linkType: soft
 
@@ -7966,17 +7966,6 @@ __metadata:
   version: 0.3.6
   resolution: "@pkgr/core@npm:0.3.6"
   checksum: 10c0/153f0f4563f505faeba13c733efa0e05e467ce1c6b941055a5fd3b4560da60fbf1dff4b11da0075f034ddda11f2842b90395f60895dde5825875b616edccc11c
-  languageName: node
-  linkType: hard
-
-"@playwright/test@npm:1.64.1":
-  version: 1.64.1
-  resolution: "@playwright/test@npm:1.64.1"
-  dependencies:
-    playwright: "npm:1.64.1"
-  bin:
-    playwright: cli.js
-  checksum: 10c0/0a1a853d76d6c532cafaf0366a5448584b766737ebd39bbd23dc0580f3d3b6ef4c833082af47a792e7fc2501f444debdfaad37a87a76cc5b195f3803fc80ea3c
   languageName: node
   linkType: hard
 
@@ -24879,32 +24868,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"playwright-core@npm:1.64.1":
-  version: 1.64.1
-  resolution: "playwright-core@npm:1.64.1"
-  bin:
-    playwright-core: cli.js
-  checksum: 10c0/91c4f5ed1cff4b0e18b6ac62f66770f5f1b6c204d4aebd6a321c07466dca18a70822ac692597c6059705a703f9768097ac551df179fb49294d639509148e04f3
-  languageName: node
-  linkType: hard
-
 "playwright-core@npm:1.65.0":
   version: 1.65.0
   resolution: "playwright-core@npm:1.65.0"
   bin:
     playwright-core: cli.js
   checksum: 10c0/ed905c6fc2457a725c3fdb3ad4500f43c7a1bb2c6e4e8c708e1e314930c7dce446a5756ad073425bf3c6e3ca975e5a35fb0221118e2d51ef7b4b6c6d13d0644c
-  languageName: node
-  linkType: hard
-
-"playwright@npm:1.64.1":
-  version: 1.64.1
-  resolution: "playwright@npm:1.64.1"
-  dependencies:
-    playwright-core: "npm:1.64.1"
-  bin:
-    playwright: cli.js
-  checksum: 10c0/edf52d0a79feca37bf383e841a467aa68750684128218eac560063991c9e4b615a94901f580cd8a088bb05fd53008ab4a0e5e8d976067698b60ae5d1de2459f3
   languageName: node
   linkType: hard
 
@@ -26645,7 +26614,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react@npm:18.3.1, react@npm:^16.13.1 || ^17.0.0 || ^18.0.0":
+"react@npm:18.3.1, react@npm:^18.0.0":
   version: 18.3.1
   resolution: "react@npm:18.3.1"
   dependencies:
@@ -27402,7 +27371,7 @@ __metadata:
     "@backstage/cli": "npm:0.36.8"
     "@backstage/e2e-test-utils": "npm:0.1.2"
     "@backstage/eslint-plugin": "npm:0.3.4"
-    "@playwright/test": "npm:1.64.1"
+    "@playwright/test": "npm:1.65.0"
     "@types/jest": "npm:30.0.0"
     "@typescript/typescript6": "npm:6.0.2"
     jest: "npm:30.5.2"
