@@ -35,18 +35,18 @@
     "@backstage/cli": "0.36.8",
     "@backstage/e2e-test-utils": "0.1.2",
     "@backstage/eslint-plugin": "0.3.4",
-    "@playwright/test": "1.65.0",
+    "@playwright/test": "1.65.2",
     "@types/jest": "30.0.0",
     "@typescript/typescript6": "6.0.2",
     "jest": "30.5.2",
     "jest-environment-jsdom": "30.5.2",
     "node-gyp": "13.1.0",
-    "oxfmt": "0.77.0",
-    "oxlint": "1.92.0",
+    "oxfmt": "0.82.0",
+    "oxlint": "1.97.0",
     "typescript": "7.0.2"
   },
   "resolutions": {
-    "@types/react": "18.3.31",
+    "@types/react": "18.3.32",
     "@types/react-dom": "18.3.7",
     "node-gyp@npm:latest": "13.1.0",
     "adm-zip@npm:0.6.0": "0.6.1",
@@ -61,5 +61,5 @@
       "oxfmt"
     ]
   },
-  "packageManager": "yarn@4.18.1"
+  "packageManager": "yarn@4.19.0"
 }
