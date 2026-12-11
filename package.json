@@ -46,8 +46,8 @@
     "typescript": "7.0.2"
   },
   "resolutions": {
-    "@types/react": "18.3.31",
-    "@types/react-dom": "18.3.7",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
     "node-gyp@npm:latest": "13.1.0",
     "adm-zip@npm:0.6.0": "0.6.1",
     "linkify-it@npm:^3.0.3": "5.0.2"
