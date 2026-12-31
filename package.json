@@ -41,16 +41,16 @@
     "jest": "30.5.2",
     "jest-environment-jsdom": "30.5.2",
     "node-gyp": "13.2.0",
-    "oxfmt": "0.83.0",
-    "oxlint": "1.98.0",
+    "oxfmt": "0.85.0",
+    "oxlint": "1.100.0",
     "typescript": "7.1.2"
   },
   "resolutions": {
     "@types/react": "18.3.33",
     "@types/react-dom": "18.3.7",
     "node-gyp@npm:latest": "13.2.0",
-    "adm-zip@npm:0.6.0": "0.6.1",
-    "linkify-it@npm:^3.0.3": "5.0.4"
+    "adm-zip@npm:0.6.0": "0.7.2",
+    "linkify-it@npm:^3.0.3": "5.0.5"
   },
   "lint-staged": {
     "*.{js,jsx,ts,tsx,mjs,cjs}": [
